@@ -1,0 +1,12 @@
+[package]
+name = "peptide-mass"
+version = "1.0.0"
+edition = "2021"
+rust-version = "1.70"
+description = "Formula, average mass, monoisotopic mass and m/z of a peptide from its one-letter sequence"
+license = "MIT"
+homepage = "https://peptideassistant.com/go/peptidemass"
+repository = "https://github.com/peptideassistant/peptide-mass"
+readme = "README.md"
+keywords = ["peptide", "mass", "chemistry", "proteomics", "bioinformatics"]
+categories = ["science", "command-line-utilities"]

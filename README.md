@@ -1,12 +1,13 @@
 # Peptide mass
 
-Works out the formula, average mass, monoisotopic mass and m/z of a linear peptide from its one-letter sequence. The same small library in nine languages, with no dependencies.
+Works out the formula, average mass, monoisotopic mass and m/z of a linear peptide from its one-letter sequence. The same small library in ten languages, with no dependencies.
 
 | Language | Install | Folder |
 |---|---|---|
 | Python | `pip install peptide-mass-calculator` | [python](python) |
 | JavaScript | `npm install peptide-mass` | [javascript](javascript) |
 | Ruby | `gem install peptide_mass` | [ruby](ruby) |
+| Rust | `cargo add peptide-mass` | [rust](rust) |
 | PHP | `composer require peptideassistant/peptide-mass` | [php](php) |
 | Go | `go get peptideassistant.com/go/peptidemass` | [go](go) |
 | Elixir | `{:peptide_mass, "~> 1.0"}` | [elixir](elixir) |
