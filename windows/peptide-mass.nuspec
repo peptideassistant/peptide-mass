@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>peptide-mass</id>
+    <version>1.0.0</version>
+    <packageSourceUrl>https://gitea.com/peptideassistant/peptide-mass/src/branch/main/windows</packageSourceUrl>
+    <owners>peptideassistant</owners>
+    <title>Peptide Mass Calculator</title>
+    <authors>Peptide Assistant</authors>
+    <projectUrl>https://peptideassistant.com/go/peptidemass</projectUrl>
+    <iconUrl>https://peptideassistant.com/icons/icon-512.png</iconUrl>
+    <copyright>2026 Peptide Assistant</copyright>
+    <licenseUrl>https://gitea.com/peptideassistant/peptide-mass/src/branch/main/windows/LICENSE</licenseUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <projectSourceUrl>https://gitea.com/peptideassistant/peptide-mass</projectSourceUrl>
+    <docsUrl>https://gitea.com/peptideassistant/peptide-mass/src/branch/main/windows/README.md</docsUrl>
+    <bugTrackerUrl>https://gitea.com/peptideassistant/peptide-mass/issues</bugTrackerUrl>
+    <tags>peptide mass-spectrometry proteomics chemistry molecular-weight calculator cli foss portable</tags>
+    <summary>Works out a peptide's formula, average mass, monoisotopic mass and m/z from its sequence.</summary>
+    <description><![CDATA[
+A small command-line calculator for linear peptides. Give it a one-letter sequence and it prints the molecular formula, the average mass, the monoisotopic mass and the m/z of the 1+, 2+ and 3+ ions. It works offline.
+
+```
+> peptide-mass CYIQNCPLG --amide --disulfides 1
+Formula            C43H66N12O12S2
+Average mass       1007.193 g/mol
+Monoisotopic mass  1006.43646 Da
+[M+1H]1+           1007.4437
+[M+2H]2+           504.2255
+[M+3H]3+           336.4861
+```
+
+## Features
+
+* Reads the 20 standard amino acids and rejects anything else.
+* Handles an acetylated N-terminus (`--acetyl`), a C-terminal amide (`--amide`) and disulfide bonds (`--disulfides N`).
+* One 64-bit program with no settings and no network access.
+
+It does not handle other modifications, isotope patterns or crosslinked chains.
+
+Made with AI assistance by the team behind [Peptide Assistant](https://peptideassistant.com).
+]]></description>
+    <releaseNotes>First release.</releaseNotes>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>

@@ -1,0 +1,16 @@
+VERIFICATION
+
+We wrote this program, and we publish this package. The program is included in the package.
+
+Source code: https://gitea.com/peptideassistant/peptide-mass/src/branch/main/windows
+
+To check it, build it yourself with Go 1.25.14 in that folder:
+
+  GOOS=windows GOARCH=amd64 CGO_ENABLED=0 go build -trimpath -buildvcs=false -o tools/peptide-mass.exe .
+
+Then compare its SHA256 checksum with this one:
+
+  peptide-mass.exe
+  f4b97f4fa043f5825925628633b9fa4b6d82321028c5d0435842b2a3a621c412
+
+License: MIT, in LICENSE.txt and at https://gitea.com/peptideassistant/peptide-mass/src/branch/main/windows/LICENSE

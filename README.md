@@ -5,7 +5,7 @@ Works out the formula, average mass, monoisotopic mass and m/z of a linear pepti
 | Language | Install | Folder |
 |---|---|---|
 | Python | `pip install peptide-mass-calculator` | [python](python) |
-| JavaScript | not on npm yet, see the folder | [javascript](javascript) |
+| JavaScript | `npm install peptide-mass` | [javascript](javascript) |
 | Ruby | `gem install peptide_mass` | [ruby](ruby) |
 | PHP | `composer require peptideassistant/peptide-mass` | [php](php) |
 | Go | `go get peptideassistant.com/go/peptidemass` | [go](go) |
@@ -19,6 +19,7 @@ The same calculation without writing code:
 | Tool | Install | Folder |
 |---|---|---|
 | Linux command line | `sudo snap install peptide-mass` | [snap](snap) |
+| Windows command line | see the folder | [windows](windows) |
 | Docker | `docker run --rm peptideassistant/peptide-mass CYIQNCPLG --amide` | [docker](docker) |
 | conda | `conda install peptideassistant::peptide-mass-calculator` | [conda](conda) |
 | Vim and Neovim | see the folder | [vim](vim) |
