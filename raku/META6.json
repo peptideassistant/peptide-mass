@@ -1,0 +1,16 @@
+{
+  "meta-version": "0",
+  "raku": "6.d",
+  "name": "Peptide::Mass",
+  "version": "1.0.0",
+  "auth": "zef:peptideassistant",
+  "api": "1",
+  "description": "Formula, average mass, monoisotopic mass and m/z of a peptide from its sequence",
+  "authors": ["Peptide Assistant"],
+  "license": "MIT",
+  "provides": { "Peptide::Mass": "lib/Peptide/Mass.rakumod" },
+  "depends": [],
+  "test-depends": ["Test"],
+  "tags": ["chemistry", "peptide", "mass", "bioinformatics", "science"],
+  "support": { "homepage": "https://peptideassistant.com" }
+}

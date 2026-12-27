@@ -1,0 +1,30 @@
+#!/usr/bin/env ruby
+# frozen_string_literal: true
+
+require "optparse"
+require "peptide_mass"
+
+options = {}
+charges = 3
+parser = OptionParser.new do |o|
+  o.banner = "Usage: peptide-mass SEQUENCE [options]"
+  o.on("--acetyl", "N-terminal acetyl group") { options[:acetyl] = true }
+  o.on("--amide", "C-terminal amide") { options[:amide] = true }
+  o.on("--disulfides N", Integer, "Disulfide bonds within the peptide") { |n| options[:disulfides] = n }
+  o.on("--charges N", Integer, "Show m/z up to this charge (default 3)") { |n| charges = n }
+  o.version = PeptideMass::VERSION
+end
+
+begin
+  parser.parse!
+  abort parser.help if ARGV.empty?
+  peptide = PeptideMass.new(ARGV.join, **options)
+rescue OptionParser::ParseError, ArgumentError => e
+  abort "peptide-mass: #{e.message}"
+end
+
+puts "Sequence           #{peptide.sequence} (#{peptide.sequence.length} residues)"
+puts "Formula            #{peptide.formula}"
+puts "Average mass       #{format('%.3f', peptide.average_mass)} g/mol"
+puts "Monoisotopic mass  #{format('%.5f', peptide.monoisotopic_mass)} Da"
+1.upto(charges) { |z| puts "m/z #{"[M+#{z == 1 ? '' : z}H]#{z == 1 ? '' : z}+".ljust(15)}#{format('%.4f', peptide.mz(z))}" }

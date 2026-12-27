@@ -1,0 +1,27 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "peptide-mass-calculator"
+version = "1.0.0"
+description = "Formula, average mass, monoisotopic mass and m/z of a linear peptide from its one-letter sequence."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+authors = [{ name = "Peptide Assistant", email = "team@peptideassistant.com" }]
+keywords = ["peptide", "mass", "mass spectrometry", "chemistry", "m/z"]
+classifiers = [
+  "Intended Audience :: Science/Research",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Chemistry",
+  "Typing :: Typed",
+]
+
+[project.urls]
+Homepage = "https://peptideassistant.com/go/peptidemass"
+"Peptide Assistant" = "https://peptideassistant.com"
+
+[project.scripts]
+peptide-mass = "peptide_mass_calculator.__main__:main"
