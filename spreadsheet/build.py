@@ -31,7 +31,7 @@ PUBCHEM = [
     ("CYFQNCPRG", "No", "Yes", 1, "C46H65N15O12S2", 1084.2, 1083.43785491),
     ("SDAAVDTSSEITTKDLKEKKEVVEEAEN", "Yes", "No", 0, "C129H215N33O55", 3108.3, 3106.5041280),
 ]
-REJECTED = [("", 0, "Enter a sequence"), ("GXG", 0, "Only the 20 standard amino acids"), ("GCG", 1, "Each disulfide bond needs two cysteines"), ("CC", 0.5, "Each disulfide bond needs two cysteines")]
+REJECTED = [("", 0, "Enter a sequence"), ("GXG", 0, "Only the 20 standard amino acids"), ("GßG", 0, "Only the 20 standard amino acids"), ("GCG", 1, "Each disulfide bond needs two cysteines"), ("CC", 0.5, "Each disulfide bond needs two cysteines")]
 
 INK, TEAL, TINT = "24302F", "3F6664", "EDF2F1"
 line = Side(style="thin", color="B9CBC9")

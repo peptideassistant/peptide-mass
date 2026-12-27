@@ -29,11 +29,13 @@ has Int @!atoms is built;
 #| Reads a one-letter sequence. Case and spaces are ignored.
 #| Dies for anything but the 20 standard amino acids.
 method new(Str $input, Bool :$acetyl = False, Bool :$amide = False, UInt :$disulfides = 0) {
-    my $sequence = $input.subst(/\s+/, :g).uc;
-    die 'sequence is empty' unless $sequence;
+    my @letters = $input.comb(/\S/);
+    die 'sequence is empty' unless @letters;
 
-    my @letters = $sequence.comb;
-    with @letters.first({ %RESIDUES{$_}:!exists }) { die "unknown amino acid: $_" }
+    # Checked one letter at a time: "ß" upper-cases to "SS", two serines.
+    with @letters.first({ %RESIDUES{.uc}:!exists }) { die "unknown amino acid: $_" }
+    @letters .= map(*.uc);
+    my $sequence = @letters.join;
     die 'disulfides needs two cysteines per bond' if $disulfides * 2 > @letters.grep('C');
 
     my Int @atoms = @WATER;

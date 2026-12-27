@@ -1,0 +1,19 @@
+{
+  "name": "peptide-mass",
+  "version": "1.0.0",
+  "description": "Formula, average mass, monoisotopic mass and m/z of a linear peptide from its one-letter sequence",
+  "keywords": ["peptide", "mass", "mass-spectrometry", "proteomics", "chemistry", "molecular-weight"],
+  "homepage": "https://peptideassistant.com/go/peptidemass",
+  "repository": { "type": "git", "url": "git+https://gitea.com/peptideassistant/peptide-mass.git", "directory": "javascript" },
+  "license": "MIT",
+  "author": "Peptide Assistant <team@peptideassistant.com> (https://peptideassistant.com)",
+  "type": "module",
+  "exports": { "types": "./index.d.ts", "default": "./index.js" },
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "bin": { "peptide-mass": "cli.js" },
+  "files": ["index.js", "index.d.ts", "cli.js"],
+  "sideEffects": false,
+  "engines": { "node": ">=18.3" },
+  "scripts": { "test": "node --test" }
+}

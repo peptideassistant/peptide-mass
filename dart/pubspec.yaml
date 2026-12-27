@@ -1,6 +1,6 @@
 name: peptide_mass
 description: Works out the formula, molecular weight, monoisotopic mass and m/z of a peptide from its one-letter sequence.
-version: 1.0.0
+version: 1.0.1
 homepage: https://peptideassistant.com
 topics:
   - chemistry

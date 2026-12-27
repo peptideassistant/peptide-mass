@@ -1,13 +1,13 @@
 context:
-  version: "1.0.0"
+  version: "1.0.1"
 
 package:
   name: peptide-mass-calculator
   version: ${{ version }}
 
 source:
-  url: https://files.pythonhosted.org/packages/f1/bc/900c38635cca69665db995148bc32b271598681b860e105221e4440f2a50/peptide_mass_calculator-1.0.0.tar.gz
-  sha256: a9ff5756ced8907e7884f9b29f4678197c60fad58ece490121d6288cc86e8f5a
+  url: https://files.pythonhosted.org/packages/21/17/028b363d56dd96f7312a47d3bac6b04d0c9ef086f3e14afb3b3bca756455/peptide_mass_calculator-1.0.1.tar.gz
+  sha256: d70bd0f873e9372b8a76429e0f83d580df19d831f53fc41ad8f4bbbf9b20aed6
 
 build:
   number: 0

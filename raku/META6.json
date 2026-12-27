@@ -2,7 +2,7 @@
   "meta-version": "0",
   "raku": "6.d",
   "name": "Peptide::Mass",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "auth": "zef:peptideassistant",
   "api": "1",
   "description": "Formula, average mass, monoisotopic mass and m/z of a peptide from its sequence",

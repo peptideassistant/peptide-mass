@@ -55,6 +55,7 @@ class PeptideMassTest < Minitest::Test
     assert_raises(ArgumentError) { PeptideMass.new(" ") }
     error = assert_raises(ArgumentError) { PeptideMass.new("GXBG") }
     assert_equal "unknown amino acid: X, B", error.message
+    assert_raises(ArgumentError) { PeptideMass.new("GßG") } # "ß" upper-cases to "SS"
     [1, -1, "1"].each { |n| assert_raises(ArgumentError) { PeptideMass.new("GCG", disulfides: n) } }
   end
 

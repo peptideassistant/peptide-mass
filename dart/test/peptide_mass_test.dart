@@ -97,6 +97,7 @@ void main() {
   test('rejects bad input', () {
     expect(() => Peptide(' '), throwsArgumentError);
     expect(() => Peptide('GXBG'), throwsArgumentError);
+    expect(() => Peptide('GßG'), throwsArgumentError);
     expect(() => Peptide('GCG', disulfides: 1), throwsArgumentError);
     expect(() => Peptide('GCG', disulfides: -1), throwsArgumentError);
   });

@@ -53,12 +53,14 @@ class Peptide:
     def __init__(
         self, sequence: str, *, acetyl: bool = False, amide: bool = False, disulfides: int = 0
     ) -> None:
-        self.sequence = "".join(sequence.split()).upper()
-        if not self.sequence:
+        letters = "".join(sequence.split())
+        if not letters:
             raise ValueError("sequence is empty")
-        unknown = [aa for aa in dict.fromkeys(self.sequence) if aa not in _RESIDUES]
+        # Checked one letter at a time: "ß" upper-cases to "SS", two serines.
+        unknown = [aa for aa in dict.fromkeys(letters) if aa.upper() not in _RESIDUES]
         if unknown:
             raise ValueError(f"unknown amino acid: {', '.join(unknown)}")
+        self.sequence = letters.upper()
         if disulfides not in range(self.sequence.count("C") // 2 + 1):
             raise ValueError("disulfides needs two cysteines per bond")
 

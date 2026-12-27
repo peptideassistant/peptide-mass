@@ -60,7 +60,8 @@ def test_ignores_case_and_white_space():
     [
         (" ", {}, "sequence is empty"),
         ("GXBG", {}, "unknown amino acid: X, B"),
-        ("GβG", {}, "unknown amino acid: Β"),
+        ("GβG", {}, "unknown amino acid: β"),
+        ("GßG", {}, "unknown amino acid: ß"),
         ("GCG", {"disulfides": 1}, "disulfides needs two cysteines per bond"),
         ("CC", {"disulfides": -1}, "disulfides needs two cysteines per bond"),
         ("CC", {"disulfides": 0.5}, "disulfides needs two cysteines per bond"),

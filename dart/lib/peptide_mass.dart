@@ -65,16 +65,20 @@ class Peptide {
     bool amide = false,
     int disulfides = 0,
   }) {
-    final letters = sequence.replaceAll(RegExp(r'\s+'), '').toUpperCase();
-    if (letters.isEmpty) {
+    final typed = sequence.replaceAll(RegExp(r'\s+'), '');
+    if (typed.isEmpty) {
       throw ArgumentError.value(sequence, 'sequence', 'is empty');
     }
-    final unknown =
-        letters.split('').toSet().difference(_residues.keys.toSet());
+    // Checked one letter at a time: 'ß' upper-cases to 'SS', two serines.
+    final unknown = typed
+        .split('')
+        .where((letter) => !_residues.containsKey(letter.toUpperCase()))
+        .toSet();
     if (unknown.isNotEmpty) {
       throw ArgumentError.value(
           sequence, 'sequence', 'unknown amino acid ${unknown.join(', ')}');
     }
+    final letters = typed.toUpperCase();
     final cysteines = 'C'.allMatches(letters).length;
     if (disulfides < 0 || disulfides * 2 > cysteines) {
       throw ArgumentError.value(

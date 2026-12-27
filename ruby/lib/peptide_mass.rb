@@ -8,7 +8,7 @@
 #   oxytocin.average_mass       # => 1007.193
 #   oxytocin.mz(1)              # => 1007.4437
 class PeptideMass
-  VERSION = "1.0.0"
+  VERSION = "1.0.1"
 
   ELEMENTS = %i[C H N O S].freeze
 
@@ -39,7 +39,7 @@ class PeptideMass
   # amide      - true when the C-terminus is an amide.
   # disulfides - number of disulfide bonds within the peptide.
   def initialize(sequence, acetyl: false, amide: false, disulfides: 0)
-    @sequence = sequence.gsub(/\s+/, "").upcase
+    @sequence = sequence.gsub(/\s+/, "").upcase(:ascii)
     raise ArgumentError, "sequence is empty" if @sequence.empty?
 
     unknown = @sequence.chars.uniq - RESIDUES.keys

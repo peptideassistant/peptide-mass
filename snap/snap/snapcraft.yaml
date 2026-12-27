@@ -1,6 +1,6 @@
 name: peptide-mass
 title: Peptide Mass
-version: "1.0.0"
+version: "1.0.1"
 summary: Formula, mass and m/z of a peptide from its sequence
 description: |
   Type a peptide sequence in one-letter codes and get its chemical formula,
@@ -29,11 +29,11 @@ platforms:
 parts:
   library:
     plugin: dump
-    source: https://files.pythonhosted.org/packages/59/3b/13b776cc77a4cca47d558d975babb435244bdb8901b4086eb8c538675ffd/peptide_mass_calculator-1.0.0-py3-none-any.whl
+    source: https://files.pythonhosted.org/packages/36/af/b43b4ccb0a4d1803754d752086a1c14511241247366e68fb898d0eb0f5e9/peptide_mass_calculator-1.0.1-py3-none-any.whl
     source-type: zip
     organize:
       peptide_mass_calculator: lib/peptide_mass_calculator
-      peptide_mass_calculator-1.0.0.dist-info/licenses/LICENSE: LICENSE
+      peptide_mass_calculator-1.0.1.dist-info/licenses/LICENSE: LICENSE
     prime: [lib, LICENSE]
   launcher:
     plugin: dump

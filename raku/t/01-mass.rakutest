@@ -33,6 +33,7 @@ dies-ok { $angiotensin.mz($_) }, "bad charge $_" for 0, -1, 1.5;
 
 throws-like { Peptide::Mass.new(' ') }, X::AdHoc, 'empty sequence', message => /empty/;
 throws-like { Peptide::Mass.new('GXG') }, X::AdHoc, 'unknown amino acid', message => /'unknown amino acid: X'/;
+dies-ok { Peptide::Mass.new('GßG') }, 'ß is not two serines';
 dies-ok { Peptide::Mass.new('GCG', :disulfides($_)) }, "bad disulfides $_" for 1, -1, 0.5;
 
 done-testing;
