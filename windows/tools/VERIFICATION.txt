@@ -2,7 +2,7 @@ VERIFICATION
 
 We wrote this program, and we publish this package. The program is included in the package.
 
-Source code: https://gitea.com/peptideassistant/peptide-mass/src/branch/main/windows
+Source code: https://gitea.com/peptideassistant/peptide-mass (the "windows" folder)
 
 To check it, build it yourself with Go 1.25.14 in that folder:
 
@@ -13,4 +13,4 @@ Then compare its SHA256 checksum with this one:
   peptide-mass.exe
   f4b97f4fa043f5825925628633b9fa4b6d82321028c5d0435842b2a3a621c412
 
-License: MIT, in LICENSE.txt and at https://gitea.com/peptideassistant/peptide-mass/src/branch/main/windows/LICENSE
+License: MIT, in LICENSE.txt and at https://gitea.com/peptideassistant/peptide-mass/raw/branch/main/windows/LICENSE

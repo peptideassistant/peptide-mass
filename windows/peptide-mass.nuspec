@@ -3,18 +3,17 @@
   <metadata>
     <id>peptide-mass</id>
     <version>1.0.0</version>
-    <packageSourceUrl>https://gitea.com/peptideassistant/peptide-mass/src/branch/main/windows</packageSourceUrl>
+    <packageSourceUrl>https://gitea.com/peptideassistant/peptide-mass</packageSourceUrl>
     <owners>peptideassistant</owners>
     <title>Peptide Mass Calculator</title>
     <authors>Peptide Assistant</authors>
     <projectUrl>https://peptideassistant.com/go/peptidemass</projectUrl>
     <iconUrl>https://peptideassistant.com/icons/icon-512.png</iconUrl>
     <copyright>2026 Peptide Assistant</copyright>
-    <licenseUrl>https://gitea.com/peptideassistant/peptide-mass/src/branch/main/windows/LICENSE</licenseUrl>
+    <licenseUrl>https://gitea.com/peptideassistant/peptide-mass/raw/branch/main/windows/LICENSE</licenseUrl>
     <requireLicenseAcceptance>false</requireLicenseAcceptance>
     <projectSourceUrl>https://gitea.com/peptideassistant/peptide-mass</projectSourceUrl>
-    <docsUrl>https://gitea.com/peptideassistant/peptide-mass/src/branch/main/windows/README.md</docsUrl>
-    <bugTrackerUrl>https://gitea.com/peptideassistant/peptide-mass/issues</bugTrackerUrl>
+    <docsUrl>https://gitea.com/peptideassistant/peptide-mass/raw/branch/main/windows/README.md</docsUrl>
     <tags>peptide mass-spectrometry proteomics chemistry molecular-weight calculator cli foss portable</tags>
     <summary>Works out a peptide's formula, average mass, monoisotopic mass and m/z from its sequence.</summary>
     <description><![CDATA[
