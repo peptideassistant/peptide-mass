@@ -13,6 +13,16 @@ Works out the formula, average mass, monoisotopic mass and m/z of a linear pepti
 | Lua | `luarocks install peptide_mass` | [lua](lua) |
 | Raku | `zef install Peptide::Mass` | [raku](raku) |
 
+The same calculation without writing code:
+
+| Tool | Install | Folder |
+|---|---|---|
+| Linux command line | `sudo snap install peptide-mass` | [snap](snap) |
+| Docker | `docker run --rm peptideassistant/peptide-mass CYIQNCPLG --amide` | [docker](docker) |
+| conda | `conda install peptideassistant::peptide-mass-calculator` | [conda](conda) |
+| Vim and Neovim | see the folder | [vim](vim) |
+| LibreOffice Calc | open the template | [spreadsheet](spreadsheet) |
+
 ```python
 from peptide_mass_calculator import Peptide
 

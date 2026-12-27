@@ -1,0 +1,44 @@
+name: peptide-mass
+title: Peptide Mass
+version: "1.0.0"
+summary: Formula, mass and m/z of a peptide from its sequence
+description: |
+  Type a peptide sequence in one-letter codes and get its chemical formula,
+  average mass, monoisotopic mass and m/z values.
+
+      peptide-mass CYIQNCPLG --amide --disulfides 1
+
+  It handles an acetylated N-terminus, an amide C-terminus and disulfide bonds.
+  The mass is for the peptide itself, without salts or water. The results match
+  PubChem for 10 known peptides.
+
+  The snap needs no network access and reads no files. Made with AI assistance
+  by Peptide Assistant.
+license: MIT
+website: https://peptideassistant.com
+contact: https://peptideassistant.com/go/peptidemass
+source-code: https://gitea.com/peptideassistant/peptide-mass
+grade: stable
+confinement: strict
+base: core24
+platforms:
+  all:
+    build-on: [amd64]
+    build-for: [all]
+
+parts:
+  library:
+    plugin: dump
+    source: https://files.pythonhosted.org/packages/59/3b/13b776cc77a4cca47d558d975babb435244bdb8901b4086eb8c538675ffd/peptide_mass_calculator-1.0.0-py3-none-any.whl
+    source-type: zip
+    organize:
+      peptide_mass_calculator: lib/peptide_mass_calculator
+      peptide_mass_calculator-1.0.0.dist-info/licenses/LICENSE: LICENSE
+    prime: [lib, LICENSE]
+  launcher:
+    plugin: dump
+    source: launcher
+
+apps:
+  peptide-mass:
+    command: bin/peptide-mass

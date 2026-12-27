@@ -1,0 +1,2 @@
+#!/bin/sh
+PYTHONPATH="$SNAP/lib" exec /usr/bin/python3 -m peptide_mass_calculator "$@"
