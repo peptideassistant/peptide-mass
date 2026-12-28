@@ -1,6 +1,12 @@
 # Peptide mass calculator for Windows
 
-A small command-line program that works out a peptide's formula, average mass, monoisotopic mass and m/z from its one-letter sequence.
+A small command-line program that works out a peptide's formula, average mass, monoisotopic mass and m/z from its one-letter sequence. Install it with [Chocolatey](https://community.chocolatey.org/packages/peptide-mass):
+
+```
+choco install peptide-mass
+```
+
+Then:
 
 ```
 > peptide-mass CYIQNCPLG --amide --disulfides 1

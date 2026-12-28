@@ -22,7 +22,7 @@ The same calculation without writing code:
 | Tool | Install | Folder |
 |---|---|---|
 | Linux command line | `sudo snap install peptide-mass` | [snap](snap) |
-| Windows command line | see the folder | [windows](windows) |
+| Windows command line | `choco install peptide-mass` | [windows](windows) |
 | Docker | `docker run --rm peptideassistant/peptide-mass CYIQNCPLG --amide` | [docker](docker) |
 | conda | `conda install peptideassistant::peptide-mass-calculator` | [conda](conda) |
 | Vim and Neovim | see the folder | [vim](vim) |
