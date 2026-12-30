@@ -36,4 +36,4 @@ Monoisotopic mass  1006.43646 Da
 
 The tests compare ten peptides with the formulas and masses listed by PubChem.
 
-Made with AI assistance by the team behind [Peptide Assistant](https://peptideassistant.com). The same library is available for [other languages](https://peptideassistant.com/go/peptidemass). MIT license.
+Made by the team behind [Peptide Assistant](https://peptideassistant.com). The same library is available for [other languages](https://peptideassistant.com/go/peptidemass). MIT license.

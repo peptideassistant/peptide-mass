@@ -27,4 +27,4 @@ Monoisotopic mass  1006.43646 Da
 
 The image is the [Python library](https://pypi.org/project/peptide-mass-calculator/) on Alpine Linux. It runs without root and needs no network. The tests compare ten peptides with the formulas and masses listed by PubChem.
 
-Made with AI assistance by the team behind [Peptide Assistant](https://peptideassistant.com). The same library is available for [other languages](https://peptideassistant.com/go/peptidemass). MIT license.
+Made by the team behind [Peptide Assistant](https://peptideassistant.com). The same library is available for [other languages](https://peptideassistant.com/go/peptidemass). MIT license.

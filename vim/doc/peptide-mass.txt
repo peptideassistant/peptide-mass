@@ -28,7 +28,7 @@ LIMITS
 Only the 20 standard amino acids. The mass is for the peptide itself: salts
 such as acetate or trifluoroacetate, and any water, are not included.
 
-Made with AI assistance by the team behind Peptide Assistant.
+Made by the team behind Peptide Assistant.
 https://peptideassistant.com
 
  vim:tw=78:ts=8:ft=help:norl:

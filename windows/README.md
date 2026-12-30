@@ -30,4 +30,4 @@ GOOS=windows GOARCH=amd64 CGO_ENABLED=0 go build -trimpath -buildvcs=false -o to
 
 The result has the same checksum as the program in the Chocolatey package. `tools/VERIFICATION.txt` lists it.
 
-Made with AI assistance by the team behind [Peptide Assistant](https://peptideassistant.com). The calculation comes from our [Go library](https://peptideassistant.com/go/peptidemass). MIT license.
+Made by the team behind [Peptide Assistant](https://peptideassistant.com). The calculation comes from our [Go library](https://peptideassistant.com/go/peptidemass). MIT license.

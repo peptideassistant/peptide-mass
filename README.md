@@ -46,4 +46,4 @@ oxytocin.mz(2)              # 504.2255
 
 The tests compare ten peptides with the formulas and masses listed by PubChem.
 
-Made with AI assistance by the team behind [Peptide Assistant](https://peptideassistant.com). Full notes and links to every package: [peptideassistant.com/go/peptidemass](https://peptideassistant.com/go/peptidemass). MIT license.
+Made by the team behind [Peptide Assistant](https://peptideassistant.com). Full notes and links to every package: [peptideassistant.com/go/peptidemass](https://peptideassistant.com/go/peptidemass). MIT license.

@@ -28,4 +28,4 @@ Options: `acetyl` for an acetylated N-terminus, `amide` for a C-terminal amide a
 
 The tests compare ten peptides with the formulas and masses listed by PubChem.
 
-Made with AI assistance by the team behind [Peptide Assistant](https://peptideassistant.com). There is a [Ruby version](https://rubygems.org/gems/peptide_mass) too. MIT license.
+Made by the team behind [Peptide Assistant](https://peptideassistant.com). There is a [Ruby version](https://rubygems.org/gems/peptide_mass) too. MIT license.

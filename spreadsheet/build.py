@@ -109,7 +109,7 @@ def build(sequence, acetyl, amide, disulfides):
         sheet.cell(row, 1).border = cell.border = Border(bottom=line)
 
     sheet["A17"] = "The mass is for the peptide itself. Salts such as acetate or trifluoroacetate, and any water, are not included."
-    sheet["A18"] = "Made with AI assistance by Peptide Assistant"
+    sheet["A18"] = "Made by Peptide Assistant"
     sheet["A18"].hyperlink = "https://peptideassistant.com"
     sheet["A2"].font = sheet["A17"].font = table["A2"].font = font(size=10, color="4E5F5E")
     sheet["A18"].font = font(size=10, color=TEAL, underline="single")

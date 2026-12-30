@@ -12,8 +12,8 @@ description: |
   The mass is for the peptide itself, without salts or water. The results match
   PubChem for 10 known peptides.
 
-  The snap needs no network access and reads no files. Made with AI assistance
-  by Peptide Assistant.
+  The snap needs no network access and reads no files. Made by
+  Peptide Assistant.
 license: MIT
 website: https://peptideassistant.com
 contact: https://peptideassistant.com/go/peptidemass

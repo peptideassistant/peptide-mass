@@ -25,4 +25,4 @@ fmt.Printf("%.4f\n", oxytocin.MZ(2))               // 504.2255
 
 The tests compare ten peptides with the formulas and masses listed by PubChem.
 
-Made with AI assistance by the team behind [Peptide Assistant](https://peptideassistant.com). There are [Ruby](https://rubygems.org/gems/peptide_mass), [Dart](https://pub.dev/packages/peptide_mass) and [Lua](https://luarocks.org/modules/peptideassistant/peptide_mass) versions too. MIT license.
+Made by the team behind [Peptide Assistant](https://peptideassistant.com). There are [Ruby](https://rubygems.org/gems/peptide_mass), [Dart](https://pub.dev/packages/peptide_mass) and [Lua](https://luarocks.org/modules/peptideassistant/peptide_mass) versions too. MIT license.

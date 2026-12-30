@@ -29,4 +29,4 @@ Options: `--acetyl`, `--amide`, `--disulfides N` and `--charges N`.
 
 The tests compare ten peptides with the formulas and masses listed by PubChem.
 
-Made with AI assistance by the team behind [Peptide Assistant](https://peptideassistant.com). There is a [Ruby version](https://rubygems.org/gems/peptide_mass) too.
+Made by the team behind [Peptide Assistant](https://peptideassistant.com). There is a [Ruby version](https://rubygems.org/gems/peptide_mass) too.

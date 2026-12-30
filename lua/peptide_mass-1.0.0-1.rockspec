@@ -12,7 +12,7 @@ Works out the formula, average mass, monoisotopic mass and m/z of a linear
 peptide from its one-letter sequence. Handles an acetylated N-terminus, an
 amidated C-terminus and disulfide bonds. No dependencies.
 
-Made with AI assistance by the team behind Peptide Assistant.
+Made by the team behind Peptide Assistant.
 ]],
    homepage = "https://peptideassistant.com",
    license = "MIT",
